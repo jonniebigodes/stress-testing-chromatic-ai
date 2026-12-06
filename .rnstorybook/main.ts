@@ -1,8 +1,14 @@
-import type { StorybookConfig } from '@storybook/react-native';
+import type { StorybookConfig } from "@storybook/react-native";
 
 const main: StorybookConfig = {
-  stories: ['./stories/**/*.stories.?(ts|tsx|js|jsx)'],
-  addons: ['@storybook/addon-ondevice-controls', '@storybook/addon-ondevice-actions'],
+  stories: ["../components/**/*.stories.?(ts|tsx|js|jsx)"],
+  // Required for Chromatic
+  addons: [],
+  /* addons: [
+    "@storybook/addon-ondevice-controls",
+    "@storybook/addon-ondevice-actions",
+  ], */
+  //logLevel: "error",
 };
 
 export default main;
