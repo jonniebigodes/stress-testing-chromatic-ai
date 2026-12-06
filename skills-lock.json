@@ -1,0 +1,96 @@
+{
+  "skills": {
+    "address-review-feedback": {
+      "commit": "0502e57e76215f4c5748087a5ba164ce16748731",
+      "computedHash": "02a54448f7080142b32c4aaeff84a076117380212310d023d9d5393eb58505bd",
+      "skillPath": "plugins/chromatic/agent-plugin/skills/address-review-feedback/SKILL.md",
+      "source": "chromaui/chromatic-plugins",
+      "sourceType": "github"
+    },
+    "check-merge-readiness": {
+      "commit": "0502e57e76215f4c5748087a5ba164ce16748731",
+      "computedHash": "4d85eec5662cb88de6ca9425a40277fe3e82d0b5c91846e2eeaeb3acc60f98cf",
+      "skillPath": "plugins/chromatic/agent-plugin/skills/check-merge-readiness/SKILL.md",
+      "source": "chromaui/chromatic-plugins",
+      "sourceType": "github"
+    },
+    "check-project-setup": {
+      "commit": "0502e57e76215f4c5748087a5ba164ce16748731",
+      "computedHash": "a78afcb1df79b78da43d76f52702d9ee98a29916c4bcea640a18c62c5e4f1c84",
+      "skillPath": "plugins/chromatic/agent-plugin/skills/check-project-setup/SKILL.md",
+      "source": "chromaui/chromatic-plugins",
+      "sourceType": "github"
+    },
+    "connect-project": {
+      "commit": "0502e57e76215f4c5748087a5ba164ce16748731",
+      "computedHash": "118d7a28718021597cbe2e123acd6fd325d8edbf9ebbb118b4aedf36d580936f",
+      "skillPath": "plugins/chromatic/agent-plugin/skills/connect-project/SKILL.md",
+      "source": "chromaui/chromatic-plugins",
+      "sourceType": "github"
+    },
+    "find-existing-component": {
+      "commit": "0502e57e76215f4c5748087a5ba164ce16748731",
+      "computedHash": "ed8eccf8ed23a0aec49c8e270cbfd17840aa84bdabaf32b129ef04fe5809c05d",
+      "skillPath": "plugins/chromatic/agent-plugin/skills/find-existing-component/SKILL.md",
+      "source": "chromaui/chromatic-plugins",
+      "sourceType": "github"
+    },
+    "fix-accessibility-violations": {
+      "commit": "0502e57e76215f4c5748087a5ba164ce16748731",
+      "computedHash": "880d7985279345aa2094b00b4d7f7ba549df6e2bfd8b3acc9d72152bd801c0f6",
+      "skillPath": "plugins/chromatic/agent-plugin/skills/fix-accessibility-violations/SKILL.md",
+      "source": "chromaui/chromatic-plugins",
+      "sourceType": "github"
+    },
+    "fix-broken-stories": {
+      "commit": "0502e57e76215f4c5748087a5ba164ce16748731",
+      "computedHash": "29cbf554294fc50a2d9a55c11e2e40ab52e8d8853b434302e9b6ef1c283c3c65",
+      "skillPath": "plugins/chromatic/agent-plugin/skills/fix-broken-stories/SKILL.md",
+      "source": "chromaui/chromatic-plugins",
+      "sourceType": "github"
+    },
+    "get-latest-build": {
+      "commit": "0502e57e76215f4c5748087a5ba164ce16748731",
+      "computedHash": "f45497a1dfdea83d968ba6d298fa99e8614851ebd990f6f6adfea690146f860d",
+      "skillPath": "plugins/chromatic/agent-plugin/skills/get-latest-build/SKILL.md",
+      "source": "chromaui/chromatic-plugins",
+      "sourceType": "github"
+    },
+    "query-chromatic": {
+      "commit": "0502e57e76215f4c5748087a5ba164ce16748731",
+      "computedHash": "7e6c3ebef1c54225438e2756b0e20031d7143757b47dae9ae79737ef56bd11d4",
+      "skillPath": "plugins/chromatic/agent-plugin/skills/query-chromatic/SKILL.md",
+      "source": "chromaui/chromatic-plugins",
+      "sourceType": "github"
+    },
+    "reduce-snapshot-usage": {
+      "commit": "0502e57e76215f4c5748087a5ba164ce16748731",
+      "computedHash": "ed070d4e4eca329d0c4faebd68814f2fa07a7f46404ab1f25e1910b888ec81b5",
+      "skillPath": "plugins/chromatic/agent-plugin/skills/reduce-snapshot-usage/SKILL.md",
+      "source": "chromaui/chromatic-plugins",
+      "sourceType": "github"
+    },
+    "review-visual-changes": {
+      "commit": "0502e57e76215f4c5748087a5ba164ce16748731",
+      "computedHash": "b1233a119623436cb74614906d9a82d87f46b3481b32b15757a1548a82bf2076",
+      "skillPath": "plugins/chromatic/agent-plugin/skills/review-visual-changes/SKILL.md",
+      "source": "chromaui/chromatic-plugins",
+      "sourceType": "github"
+    },
+    "run-build": {
+      "commit": "0502e57e76215f4c5748087a5ba164ce16748731",
+      "computedHash": "b7eac69e82596e5ddc3df3514e659b595baf6766396f27611fd3791df3f7a39e",
+      "skillPath": "plugins/chromatic/agent-plugin/skills/run-build/SKILL.md",
+      "source": "chromaui/chromatic-plugins",
+      "sourceType": "github"
+    },
+    "triage-flaky-stories": {
+      "commit": "0502e57e76215f4c5748087a5ba164ce16748731",
+      "computedHash": "384197f779f52b12629e3fc0123e97756b6376bd79e4ccc85b6f0f599616d5d3",
+      "skillPath": "plugins/chromatic/agent-plugin/skills/triage-flaky-stories/SKILL.md",
+      "source": "chromaui/chromatic-plugins",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
